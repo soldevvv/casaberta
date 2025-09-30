@@ -1,0 +1,55 @@
+body {
+    background-color: aqua;
+}
+header {
+    width:100%;
+    height: 20%;
+
+    background-color: aquamarine;
+    border: solid black 2px;
+    margin-bottom: 20px;
+
+    text-align: center;
+}
+.texto~header  {
+    position: fixed;
+
+}
+.imgD, .imgE {
+    display: flex;
+    flex-direction:column;
+    width: 25%;
+    height: 25%;
+    margin-bottom: 2%;
+    margin-right: 2%;
+}
+
+.imgE {
+    float: left;
+    width: 25%;
+    height: 25%;
+    margin-bottom: 2%;
+    margin-left: 2%;
+}
+.imgD {
+    float: right;
+    width: 25%;
+    height: 25%;
+    margin-bottom: 2%;
+    margin-left: 2%;
+    
+    
+
+}
+.flexbox {
+    display: flex;
+    flex-direction:column;
+}
+
+h5 {
+    text-align: center;
+    justify-content: justify;
+    background-color:blanchedalmond;
+
+
+}
